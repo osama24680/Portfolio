@@ -111,7 +111,6 @@ const projects = [
     cover: emcCover,
     tags: ["WordPress", "Elementor", "Figma", "Responsive Design", "Custom CSS"],
     category: "WordPress",
-    featured: true,
     live: "https://royalblue-lark-781718.hostingersite.com",
   },
 ];
@@ -155,7 +154,7 @@ export default function Projects() {
           {visible.map((project, i) => (
             <article
               key={project.title}
-              className={`lux_card lux_lift project_card ${project.featured ? "project_featured" : ""}`}
+              className="lux_card lux_lift project_card"
               onMouseMove={trackSpotlight}
             >
               <div className="project_cover">

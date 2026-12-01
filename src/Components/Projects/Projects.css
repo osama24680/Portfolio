@@ -193,7 +193,10 @@
 
     /* one card alone: the middle four columns, cover beside the text */
     .project_card:last-child:nth-child(3n + 1) {
-        grid-column: 2 / 6;
+        grid-column: 1 / -1;
+        justify-self: center;
+        width: 100%;
+        max-width: 980px;
         flex-direction: row;
     }
 
@@ -216,67 +219,53 @@
 
 @media (min-width: 1025px) {
     .project_card:last-child:nth-child(3n + 1) .project_cover {
-        flex: 0 0 50%;
+        flex: 0 0 55%;
         aspect-ratio: auto;
-        min-height: 320px;
+        min-height: 440px;
     }
 
     .project_card:last-child:nth-child(3n + 1) .project_body {
         justify-content: center;
     }
+
+    /* the paragraph keeps its natural height so the content stays grouped in the middle */
+    .project_card:last-child:nth-child(3n + 1) .project_body p {
+        flex: none;
+    }
+
+    .project_card:last-child:nth-child(3n + 1) .project_body h3 {
+        font-size: 1.4rem;
+    }
+
+    .project_card:last-child:nth-child(3n + 1) .project_body {
+        padding: 2rem 2.2rem;
+        gap: 1rem;
+    }
 }
 
 @media (min-width: 601px) and (max-width: 1024px) {
     .project_card:last-child:nth-child(odd) .project_cover {
-        flex: 0 0 50%;
-        aspect-ratio: auto;
-        min-height: 300px;
-    }
-
-    .project_card:last-child:nth-child(odd) .project_body {
-        justify-content: center;
-    }
-}
-
-/* ---------- EMC: the one WordPress project, shown as a wider featured card ---------- */
-@media (min-width: 1025px) {
-    .project_card.project_featured {
-        grid-column: 2 / 6;
-        flex-direction: row;
-    }
-
-    .project_card.project_featured .project_cover {
         flex: 0 0 52%;
         aspect-ratio: auto;
         min-height: 380px;
     }
 
-    .project_card.project_featured .project_body {
+    .project_card:last-child:nth-child(odd) .project_body {
         justify-content: center;
     }
 
-    /* the two cards left before the featured one sit centred in their row */
-    .projects_grid:has(.project_featured:last-child) .project_card:nth-child(3n + 1):nth-last-child(3) {
-        grid-column: 2 / 4;
+    /* the paragraph keeps its natural height so the content stays grouped in the middle */
+    .project_card:last-child:nth-child(odd) .project_body p {
+        flex: none;
     }
 
-    .projects_grid:has(.project_featured:last-child) .project_card:nth-child(3n + 2):nth-last-child(2) {
-        grid-column: 4 / 6;
-    }
-}
-
-@media (min-width: 601px) and (max-width: 1024px) {
-    .project_card.project_featured,
-    .projects_grid:has(.project_featured:last-child) .project_card:nth-child(odd):nth-last-child(2) {
-        grid-column: 1 / -1;
-        flex-direction: row;
+    .project_card:last-child:nth-child(odd) .project_body h3 {
+        font-size: 1.4rem;
     }
 
-    .project_card.project_featured .project_cover,
-    .projects_grid:has(.project_featured:last-child) .project_card:nth-child(odd):nth-last-child(2) .project_cover {
-        flex: 0 0 50%;
-        aspect-ratio: auto;
-        min-height: 320px;
+    .project_card:last-child:nth-child(odd) .project_body {
+        padding: 2rem 2.2rem;
+        gap: 1rem;
     }
 }
 
