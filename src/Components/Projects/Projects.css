@@ -196,8 +196,8 @@
         grid-column: 1 / -1;
         justify-self: center;
         width: 100%;
-        max-width: 980px;
         flex-direction: row;
+        align-items: center;
     }
 
     /* two cards left: centre the pair */
@@ -213,15 +213,15 @@
 @media (min-width: 601px) and (max-width: 1024px) {
     .project_card:last-child:nth-child(odd) {
         grid-column: 1 / -1;
-        flex-direction: row;
     }
 }
 
 @media (min-width: 1025px) {
+    /* the cover keeps the screenshot's own 16:10 shape, so nothing is cropped */
     .project_card:last-child:nth-child(3n + 1) .project_cover {
-        flex: 0 0 55%;
-        aspect-ratio: auto;
-        min-height: 440px;
+        flex: 0 0 60%;
+        aspect-ratio: 16 / 10;
+        align-self: center;
     }
 
     .project_card:last-child:nth-child(3n + 1) .project_body {
@@ -245,9 +245,7 @@
 
 @media (min-width: 601px) and (max-width: 1024px) {
     .project_card:last-child:nth-child(odd) .project_cover {
-        flex: 0 0 52%;
-        aspect-ratio: auto;
-        min-height: 380px;
+        aspect-ratio: 16 / 10;
     }
 
     .project_card:last-child:nth-child(odd) .project_body {
