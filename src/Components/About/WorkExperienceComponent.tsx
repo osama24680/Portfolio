@@ -22,8 +22,8 @@ const jobs: IJob[] = [
     location: "Alexandria",
     type: "Internship",
     points: [
-      "Built the EMC corporate website for a BIM & engineering company in WordPress and Elementor, from a Figma design.",
       "Building iFikra Hub with the front-end team — the company's Nx + pnpm monorepo of seven Next.js 16 apps — shipping features through reviewed pull requests with unit and Playwright end-to-end tests.",
+      "Built the EMC corporate website for a BIM & engineering company in WordPress and Elementor, from a Figma design.",
     ],
     stack: ["Next.js 16", "TypeScript", "Tailwind", "Nx", "pnpm", "Playwright", "WordPress", "Elementor"],
   },
