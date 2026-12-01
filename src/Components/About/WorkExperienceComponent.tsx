@@ -22,12 +22,10 @@ const jobs: IJob[] = [
     location: "Alexandria",
     type: "Internship",
     points: [
-      "Building a bilingual (English / Arabic, RTL) dental platform — a patient-facing website and a clinic dashboard — with Next.js.",
-      "Shipped the Blog, Pricing, Testimonials and Appointment pages, fully localized with next-intl.",
       "Built the EMC corporate website for a BIM & engineering company in WordPress and Elementor, from a Figma design.",
-      "Contributing to iFikra Hub — the company's Nx + pnpm monorepo of seven Next.js 16 apps — through reviewed pull requests, with unit and Playwright end-to-end tests.",
+      "Building iFikra Hub with the front-end team — the company's Nx + pnpm monorepo of seven Next.js 16 apps — shipping features through reviewed pull requests with unit and Playwright end-to-end tests.",
     ],
-    stack: ["Next.js", "TypeScript", "Tailwind", "next-intl", "TanStack Query", "Nx", "Playwright", "WordPress", "Elementor"],
+    stack: ["Next.js 16", "TypeScript", "Tailwind", "Nx", "pnpm", "Playwright", "WordPress", "Elementor"],
   },
   {
     company: "DevOra",

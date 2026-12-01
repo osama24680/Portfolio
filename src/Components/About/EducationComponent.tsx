@@ -17,6 +17,13 @@ interface ITraining {
 
 const trainings: ITraining[] = [
   {
+    icon: "🤖",
+    logo: "imperious",
+    title: "AI Diploma — Imperious University of America",
+    period: "Jul 2024 – Feb 2025",
+    description: "Python, data analysis, data science, machine learning and deep learning.",
+  },
+  {
     icon: "💻",
     title: "Front-End Diploma — SEFF",
     period: "Dec 2022 – Mar 2023",

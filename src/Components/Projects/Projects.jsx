@@ -200,6 +200,11 @@ export default function Projects() {
             </article>
           ))}
         </div>
+
+        <p className="projects_more">
+          I also design — ads, posters and photo manipulation.{" "}
+          <a href="/gallery">See the design gallery <FiArrowUpRight /></a>
+        </p>
       </div>
     </section>
   );
