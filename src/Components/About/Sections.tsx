@@ -7,7 +7,7 @@ export default function ExperienceSection() {
   return (
     <section id="experience">
       <h2>Experience &amp; Education</h2>
-      <h5 className="text_light">Where I've worked and studied</h5>
+      <p className="text_light">Where I've worked and studied</p>
       <div className="container about_content resume_grid">
         <div className="resume_col">
           <span className="about-label">EXPERIENCE</span>

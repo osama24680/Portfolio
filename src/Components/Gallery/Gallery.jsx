@@ -180,7 +180,7 @@ export default function Gallery() {
   return (
     <section id="gallery">
       <h2>Design Gallery</h2>
-      <h5 className="text_light">Photoshop artworks, ads &amp; posters</h5>
+      <p className="text_light">Photoshop artworks, ads &amp; posters</p>
 
       <div className="container">
         <div className="gallery_filters">

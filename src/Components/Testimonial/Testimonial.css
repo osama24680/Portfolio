@@ -54,7 +54,8 @@
     border-radius: 50%;
 }
 
-.testimonial_card h4 {
+.testimonial_card h3 {
+    margin: 0;
     font-size: 1rem;
     font-weight: 600;
 }

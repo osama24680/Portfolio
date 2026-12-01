@@ -1,11 +1,11 @@
 import { useState } from "react";
 import { FiGithub, FiArrowUpRight, FiImage } from "react-icons/fi";
 import { trackSpotlight } from "../../utils/spotlight";
-import taskflowCover from "../../assets/projects/taskflow.jpg";
-import cinaflixCover from "../../assets/projects/cinaflix.jpg";
-import freshcartCover from "../../assets/projects/freshcart.jpg";
-import vectosCover from "../../assets/projects/vectos.jpg";
-import emcCover from "../../assets/projects/emc.jpg";
+import taskflowCover from "../../assets/projects/taskflow.webp";
+import cinaflixCover from "../../assets/projects/cinaflix.webp";
+import freshcartCover from "../../assets/projects/freshcart.webp";
+import vectosCover from "../../assets/projects/vectos.webp";
+import emcCover from "../../assets/projects/emc.webp";
 import "./Projects.css";
 
 // Covers are served from the old portfolio's Sanity CDN, resized on the fly.
@@ -131,7 +131,7 @@ export default function Projects() {
   return (
     <section id="projects">
       <h2>Projects</h2>
-      <h5 className="text_light">Things I've built</h5>
+      <p className="text_light">Things I've built</p>
 
       <div className="container">
         <div className="project_filters">

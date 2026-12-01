@@ -71,7 +71,7 @@ const WorkExperienceComponent = ({}: IProps) => {
           <li className="work_item" key={job.company + job.period}>
             <div className="work_item_head">
               <div>
-                <h4>{job.role}</h4>
+                <h3>{job.role}</h3>
                 <span className="work_company">{job.company}</span>
               </div>
               <span

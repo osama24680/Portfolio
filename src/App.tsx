@@ -25,12 +25,14 @@ function App() {
       <CommandPalette />
       <Header />
       <Navbar />
+      <main>
       <Projects />
       <ExperienceSection />
       <Skills />
       <Venture />
       <Testimonial />
       <Contact />
+      </main>
       <Footer />
     </div>
   );

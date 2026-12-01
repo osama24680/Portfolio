@@ -4,7 +4,7 @@ import { decodeText } from "./decodeText";
 // Elements that fade up into place the first time they scroll into view.
 const SELECTOR = [
   "section > h2",
-  "section > h5",
+  "section > .text_light",
   ".lux_card",
   ".gallery_item",
   ".skills_marquee",

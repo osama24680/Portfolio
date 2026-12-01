@@ -17,13 +17,13 @@ export default function Testimonial() {
   return (
     <section id="testimonial">
       <h2>Testimonial</h2>
-      <h5 className="text_light">What clients say</h5>
+      <p className="text_light">What clients say</p>
 
       <div className="container">
         <figure className="lux_card lux_gold testimonial_card" onMouseMove={trackSpotlight}>
           <FaQuoteLeft className="testimonial_mark" />
 
-          <div className="testimonial_stars" aria-label="5 out of 5 stars">
+          <div className="testimonial_stars" role="img" aria-label="5 out of 5 stars">
             {Array.from({ length: 5 }, (_, i) => (
               <FaStar key={i} />
             ))}
@@ -39,7 +39,7 @@ export default function Testimonial() {
                 .join("")}
             </span>
             <div>
-              <h4>{review.name}</h4>
+              <h3>{review.name}</h3>
               <small>
                 {review.source} · {review.project}
               </small>

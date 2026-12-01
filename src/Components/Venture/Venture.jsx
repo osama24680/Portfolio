@@ -83,7 +83,7 @@ export default function Venture() {
   return (
     <section id="venture" ref={sectionRef} className="venture_open">
       <h2>The Venture</h2>
-      <h5 className="text_light">Founder story · {venture.name}</h5>
+      <p className="text_light">Founder story · {venture.name}</p>
 
       <div className="container venture_wrap">
         {/* ---------- Intro ---------- */}

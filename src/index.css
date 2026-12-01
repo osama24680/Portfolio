@@ -125,7 +125,7 @@ section>h2 {
 }
 
 /* section subtitle: small caps framed by fading hairlines */
-section>h5.text_light {
+section>.text_light {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -138,15 +138,15 @@ section>h5.text_light {
     color: var(--colorPrimary);
 }
 
-section>h5.text_light::before,
-section>h5.text_light::after {
+section>.text_light::before,
+section>.text_light::after {
     content: "";
     width: 48px;
     height: 1px;
     background: linear-gradient(90deg, transparent, var(--aqua));
 }
 
-section>h5.text_light::after {
+section>.text_light::after {
     background: linear-gradient(90deg, var(--violet), transparent);
 }
 
@@ -367,3 +367,16 @@ img {
     }
 }
 
+
+/* text only screen readers hear */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}

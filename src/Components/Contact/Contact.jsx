@@ -94,7 +94,7 @@ export default function Contact() {
   return (
     <section id="contact">
       <h2>Contact Me</h2>
-      <h5 className="text_light">Let's build something meaningful together</h5>
+      <p className="text_light">Let's build something meaningful together</p>
 
       <div className="container contact_container">
         <div className="contact_side">
@@ -144,7 +144,7 @@ export default function Contact() {
             </label>
           </div>
           {/* honeypot — hidden from people, catches spam bots */}
-          <input type="text" name="_honey" className="form_honey" tabIndex={-1} autoComplete="off" />
+          <input type="text" name="_honey" className="form_honey" tabIndex={-1} autoComplete="off" aria-label="Leave this field empty" aria-hidden="true" />
 
           <label>
             <span>Message</span>

@@ -102,7 +102,7 @@ export default function Experience() {
   return (
     <section id="skills">
       <h2>Skills &amp; Toolkit</h2>
-      <h5 className="text_light">The tools I craft with</h5>
+      <p className="text_light">The tools I craft with</p>
 
       <div className="container skills_bento">
         <article className="lux_card lux_lift bento_card bento_core" onMouseMove={trackSpotlight}>

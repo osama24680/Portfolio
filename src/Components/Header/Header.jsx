@@ -3,7 +3,7 @@ import { SiReact, SiNextdotjs, SiTypescript, SiRedux, SiUpwork } from "react-ico
 import { BsLinkedin, BsGithub } from "react-icons/bs";
 import { FiArrowUpRight, FiDownload, FiCode, FiTrendingUp, FiAward } from "react-icons/fi";
 import CV from "../../assets/cv.pdf";
-import osama from "../../assets/osama.png";
+import osama from "../../assets/osama.webp";
 import { useHeroPointer, useTypewriter, magnetic } from "./useHeroEffects";
 import "./Header.css";
 
@@ -61,7 +61,8 @@ export default function Header() {
 
           <div className="hero_role">
             <span className="hero_role_prefix">I'm a</span>
-            <span className="hero_role_word" aria-label={roles.join(", ")}>
+            <span className="hero_role_word">
+              <span className="sr-only">{roles.join(", ")}</span>
               <span aria-hidden="true">{role}</span>
               <span className="hero_caret" aria-hidden="true" />
             </span>
