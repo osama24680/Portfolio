@@ -17,29 +17,32 @@ const fullOf = (file) => fulls[`../../assets/gallery/full/${file}.jpg`];
 const MANIPULATION = "Photo Manipulation";
 const ADS = "Ad Design";
 const POSTERS = "Posters & Social";
+const ILLUSTRATION = "Illustration";
+// made with generative AI tools, kept apart and labelled as such
+const AI_ART = "AI Art";
 
 // ratio = width / height of the original; color = average color, shown while loading
 const artworks = [
   { file: "raven", title: "Nevermore", category: MANIPULATION, ratio: 1.429, color: "#25183c" },
   { file: "girl-in-space", title: "Between Worlds", category: MANIPULATION, ratio: 1.635, color: "#20094b" },
   { file: "cyborg3", title: "Half Human", category: MANIPULATION, ratio: 0.667, color: "#65c7d6" },
-  { file: "pyrmids-in-space-1", title: "Pyramids Among the Stars", category: MANIPULATION, ratio: 1, color: "#2f2731" },
+  { file: "pyrmids-in-space-1", title: "Pyramids Among the Stars", category: AI_ART, ratio: 1, color: "#2f2731" },
   { file: "juhaina", title: "Juhayna Zabado", category: ADS, ratio: 1, color: "#e6261c" },
   { file: "patronus", title: "Spirit of the Forest", category: MANIPULATION, ratio: 1.778, color: "#2f4042" },
   { file: "girl-in-triangle2", title: "Neon Geometry", category: MANIPULATION, ratio: 0.92, color: "#a64a46" },
-  { file: "mountain-eye", title: "The Mountain's Eye", category: MANIPULATION, ratio: 1, color: "#0c1216" },
+  { file: "mountain-eye", title: "The Mountain's Eye", category: AI_ART, ratio: 1, color: "#0c1216" },
   { file: "server-balancer", title: "Server Load Balancer", category: POSTERS, ratio: 0.707, color: "#263170" },
   { file: "angel-girl", title: "Frostwing", category: MANIPULATION, ratio: 1.324, color: "#214379" },
   { file: "sandface", title: "Stardust", category: MANIPULATION, ratio: 0.667, color: "#1f042f" },
   { file: "heinz", title: "Heinz Ketchup", category: ADS, ratio: 1, color: "#b52a24" },
-  { file: "time-travel", title: "The Time Gate", category: MANIPULATION, ratio: 1, color: "#5b3b33" },
+  { file: "time-travel", title: "The Time Gate", category: AI_ART, ratio: 1, color: "#5b3b33" },
   { file: "storm", title: "Eye of the Storm", category: MANIPULATION, ratio: 1.714, color: "#195180" },
   { file: "girl-in-neon", title: "Neon Nights", category: MANIPULATION, ratio: 0.667, color: "#4d1249" },
   { file: "gaming-poster", title: "Battleground", category: POSTERS, ratio: 1.631, color: "#4c4756" },
   { file: "girl-in-triangle", title: "Violet Prism", category: MANIPULATION, ratio: 0.728, color: "#6c2481" },
   { file: "pizza", title: "Yummy Pizza", category: ADS, ratio: 1, color: "#a40a05" },
   { file: "child", title: "The World Beyond", category: MANIPULATION, ratio: 1.499, color: "#080812" },
-  { file: "girl-in-street", title: "Neon Rain", category: MANIPULATION, ratio: 0.667, color: "#222b22" },
+  { file: "girl-in-street", title: "Neon Rain", category: AI_ART, ratio: 0.667, color: "#222b22" },
   { file: "ieee", title: "Eid Greeting — IEEE AAST", category: POSTERS, ratio: 1, color: "#142c48" },
   { file: "myeffect", title: "Earthbound", category: MANIPULATION, ratio: 1.601, color: "#988d77" },
   { file: "queen", title: "The Queen's Mirror", category: MANIPULATION, ratio: 0.667, color: "#603e37" },
@@ -51,9 +54,13 @@ const artworks = [
   { file: "cracked-girl", title: "Porcelain", category: MANIPULATION, ratio: 1.703, color: "#cbbbc2" },
   { file: "strawbery-juice", title: "Natural Taste", category: ADS, ratio: 1, color: "#7d1010" },
   { file: "like-girl", title: "Double Tap", category: MANIPULATION, ratio: 0.667, color: "#020201" },
+  { file: "bird", title: "Low-Poly Macaw", category: ILLUSTRATION, ratio: 1, color: "#c7b0ad" },
+  { file: "dog", title: "Low-Poly Puppy", category: ILLUSTRATION, ratio: 2.023, color: "#898c96" },
+  { file: "face", title: "City Within", category: MANIPULATION, ratio: 1, color: "#b6adad" },
+  { file: "girl-in-glass", title: "Shattered", category: MANIPULATION, ratio: 0.77, color: "#cad0d6" },
 ].map((art) => ({ ...art, thumb: thumbOf(art.file), full: fullOf(art.file) }));
 
-const categories = ["All", MANIPULATION, ADS, POSTERS];
+const categories = ["All", MANIPULATION, ADS, POSTERS, ILLUSTRATION, AI_ART];
 const PREVIEW_COUNT = 14;
 
 // ideal row height for the available width
@@ -180,7 +187,7 @@ export default function Gallery() {
   return (
     <section id="gallery">
       <h2>Design Gallery</h2>
-      <p className="text_light">Photoshop artworks, ads &amp; posters</p>
+      <p className="text_light">Photo manipulation, ads, posters and illustration</p>
 
       <div className="container">
         <div className="gallery_filters">

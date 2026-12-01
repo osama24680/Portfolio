@@ -205,7 +205,7 @@ export default function Projects() {
           </span>
           <span className="design_cta_text">
             <strong>I also design</strong>
-            <small>31 ads, posters and photo manipulations made in Photoshop</small>
+            <small>Ads, posters, photo manipulation and low-poly illustration</small>
           </span>
           <span className="design_cta_btn">
             View the gallery <FiArrowUpRight />
