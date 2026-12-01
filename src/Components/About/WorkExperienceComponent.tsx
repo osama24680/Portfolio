@@ -24,9 +24,10 @@ const jobs: IJob[] = [
     points: [
       "Building a bilingual (English / Arabic, RTL) dental platform — a patient-facing website and a clinic dashboard — with Next.js.",
       "Shipped the Blog, Pricing, Testimonials and Appointment pages, fully localized with next-intl.",
-      "Building medical websites in WordPress with Elementor.",
+      "Built the EMC corporate website for a BIM & engineering company in WordPress and Elementor, from a Figma design.",
+      "Contributing to iFikra Hub — the company's Nx + pnpm monorepo of seven Next.js 16 apps — through reviewed pull requests, with unit and Playwright end-to-end tests.",
     ],
-    stack: ["Next.js", "TypeScript", "Tailwind", "next-intl", "TanStack Query", "WordPress", "Elementor"],
+    stack: ["Next.js", "TypeScript", "Tailwind", "next-intl", "TanStack Query", "Nx", "Playwright", "WordPress", "Elementor"],
   },
   {
     company: "DevOra",
@@ -49,17 +50,6 @@ const jobs: IJob[] = [
     type: "Full-Time",
     points: [
       "Contributed React features to an existing production project and helped build a second project from scratch alongside a team of engineers.",
-    ],
-  },
-  {
-    company: "Sidi Kerir Petrochemicals (SIDPEC)",
-    role: "Engineering Intern",
-    period: "Sep 2023",
-    location: "Alexandria",
-    type: "Internship",
-    points: [
-      "Industrial internship at SIDPEC facilities during my 3rd year of engineering.",
-      "Certified for exemplary performance in the program.",
     ],
   },
   {

@@ -48,30 +48,13 @@
 /* ---------- Grid ---------- */
 .projects_grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 1.25rem;
 }
 
 .project_card {
     display: flex;
     flex-direction: column;
-}
-
-/* an odd card left alone in the last row spans the full width,
-   with the cover beside the text so it stays the same height as the others */
-.project_card:last-child:nth-child(odd) {
-    grid-column: 1 / -1;
-    flex-direction: row;
-}
-
-.project_card:last-child:nth-child(odd) .project_cover {
-    flex: 0 0 50%;
-    aspect-ratio: auto;
-    min-height: 100%;
-}
-
-.project_card:last-child:nth-child(odd) .project_body {
-    justify-content: center;
 }
 
 /* ---------- Cover ---------- */
@@ -184,18 +167,15 @@
     border-color: #fff;
 }
 
+/* =================== Media Quiry (tablets) ================= */
+@media(max-width:1024px) {
+    .projects_grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
 /* =================== Media Quiry (phones) ================= */
 @media(max-width:600px) {
-    .project_card:last-child:nth-child(odd) {
-        flex-direction: column;
-    }
-
-    .project_card:last-child:nth-child(odd) .project_cover {
-        flex: none;
-        aspect-ratio: 16 / 10;
-        min-height: 0;
-    }
-
     .projects_grid {
         grid-template-columns: minmax(0, 1fr);
     }

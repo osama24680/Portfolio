@@ -12,10 +12,35 @@
     color: var(--colorLight);
 }
 
-#experience .work,
-#education .education {
-    max-width: 960px;
+.resume_grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+    gap: 1.5rem;
+    align-items: start;
+}
+
+.resume_grid .work,
+.resume_grid .education {
     margin-top: 0;
+    padding: 28px;
+}
+
+/* the education column is narrow: certifications stack in one column */
+.resume_grid .edu_trainings_grid {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+@media (max-width: 1024px) {
+    .resume_grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .resume_grid .work,
+    .resume_grid .education {
+        padding: 22px 18px;
+    }
 }
 
 .edu_grad_note {
@@ -26,4 +51,12 @@
 .edu_grad_note a {
     color: #4db5ff;
     white-space: nowrap;
+}
+
+.resume_col {
+    text-align: left;
+}
+
+.resume_col > .about-label {
+    margin: 0 0 12px 4px;
 }

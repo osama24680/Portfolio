@@ -1,17 +1,16 @@
 import { useEffect, useState } from "react";
 import { AiOutlineHome } from "react-icons/ai";
 import { BiBook, BiMessageSquareDetail } from "react-icons/bi";
-import { MdWorkOutline, MdOutlineSchool } from "react-icons/md";
+import { MdWorkOutline } from "react-icons/md";
 import { FiFolder, FiZap } from "react-icons/fi";
 import "./Navbar.css";
 
 const links = [
   { id: "header", label: "Home", Icon: AiOutlineHome },
   { id: "projects", label: "Projects", Icon: FiFolder },
-  { id: "experience", label: "Experience", Icon: MdWorkOutline },
+  { id: "experience", label: "Experience & Education", Icon: MdWorkOutline },
   { id: "skills", label: "Skills", Icon: BiBook },
   { id: "venture", label: "Venture", Icon: FiZap },
-  { id: "education", label: "Education", Icon: MdOutlineSchool },
   { id: "contact", label: "Contact", Icon: BiMessageSquareDetail },
 ];
 

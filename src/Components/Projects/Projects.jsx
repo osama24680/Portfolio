@@ -5,6 +5,7 @@ import taskflowCover from "../../assets/projects/taskflow.jpg";
 import cinaflixCover from "../../assets/projects/cinaflix.jpg";
 import freshcartCover from "../../assets/projects/freshcart.jpg";
 import vectosCover from "../../assets/projects/vectos.jpg";
+import emcCover from "../../assets/projects/emc.jpg";
 import "./Projects.css";
 
 // Covers are served from the old portfolio's Sanity CDN, resized on the fly.
@@ -103,12 +104,22 @@ const projects = [
     live: "https://vera-green.vercel.app/",
     github: "https://github.com/osama24680/Vera",
   },
+  {
+    title: "EMC — BIM & Engineering Company",
+    description:
+      "The corporate website of EMC, a BIM and engineering firm working across the Gulf and Egypt — built at iFikra from a Figma design into responsive WordPress pages with Elementor.",
+    cover: emcCover,
+    tags: ["WordPress", "Elementor", "Figma", "Responsive Design", "Custom CSS"],
+    category: "WordPress",
+    live: "https://royalblue-lark-781718.hostingersite.com",
+  },
 ];
 
 const filters = [
   { id: "All", label: "All" },
   { id: "React", label: "React.js" },
   { id: "Next", label: "Next.js" },
+  { id: "WordPress", label: "WordPress" },
 ];
 
 export default function Projects() {
@@ -174,14 +185,16 @@ export default function Projects() {
                       Live Demo <FiArrowUpRight />
                     </a>
                   )}
-                  <a
-                    href={project.github}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="project_code"
-                  >
-                    <FiGithub /> Code
-                  </a>
+                  {project.github && (
+                    <a
+                      href={project.github}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="project_code"
+                    >
+                      <FiGithub /> Code
+                    </a>
+                  )}
                 </div>
               </div>
             </article>

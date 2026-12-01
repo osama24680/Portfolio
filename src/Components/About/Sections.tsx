@@ -2,27 +2,21 @@ import WorkExperienceComponent from "./WorkExperienceComponent.tsx";
 import EducationComponent from "./EducationComponent.tsx";
 import "./Sections.css";
 
-// Work history gets its own section right after the projects —
-// it used to hide behind a tab inside "About".
-export function ExperienceSection() {
+// Work history and education side by side, right after the projects.
+export default function ExperienceSection() {
   return (
     <section id="experience">
-      <h2>Experience</h2>
-      <h5 className="text_light">Where I've worked</h5>
-      <div className="container about_content">
-        <WorkExperienceComponent />
-      </div>
-    </section>
-  );
-}
-
-export function EducationSection() {
-  return (
-    <section id="education">
-      <h2>Education</h2>
-      <h5 className="text_light">Degree &amp; certifications</h5>
-      <div className="container about_content">
-        <EducationComponent />
+      <h2>Experience &amp; Education</h2>
+      <h5 className="text_light">Where I've worked and studied</h5>
+      <div className="container about_content resume_grid">
+        <div className="resume_col">
+          <span className="about-label">EXPERIENCE</span>
+          <WorkExperienceComponent />
+        </div>
+        <div className="resume_col" id="education">
+          <span className="about-label">EDUCATION</span>
+          <EducationComponent />
+        </div>
       </div>
     </section>
   );

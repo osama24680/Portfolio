@@ -26,6 +26,7 @@ import {
   SiWordpress,
   SiElementor,
 } from "react-icons/si";
+import { TbRegex, TbAtom2 } from "react-icons/tb";
 
 import {
   MdOutlineHub,
@@ -59,6 +60,7 @@ const groups = [
       { name: "GraphQL", Icon: SiGraphql, color: "#E10098" },
       { name: "JWT", Icon: SiJsonwebtokens, color: "#d63aff" },
       { name: "Yup", Icon: MdRule, color: "#4ade80" },
+      { name: "Regex", Icon: TbRegex, color: "#fbbf24" },
     ],
   },
   {
@@ -67,6 +69,7 @@ const groups = [
     title: "UI, Styling & Motion",
     caption: "Scalable components, pixel-perfect and alive.",
     skills: [
+      { name: "Atomic Design", Icon: TbAtom2, color: "#61DAFB" },
       { name: "HTML5", Icon: SiHtml5, color: "#E34F26" },
       { name: "CSS3", Icon: SiCss3, color: "#2965F1" },
       { name: "Sass", Icon: SiSass, color: "#CC6699" },

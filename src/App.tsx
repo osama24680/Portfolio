@@ -2,7 +2,7 @@ import React, { useEffect } from "react";
 import Header from "./Components/Header/Header.jsx";
 import Navbar from "./Components/Navbar/Navbar.jsx";
 import Projects from "./Components/Projects/Projects.jsx";
-import { ExperienceSection, EducationSection } from "./Components/About/Sections.tsx";
+import ExperienceSection from "./Components/About/Sections.tsx";
 import Skills from "./Components/Experience/Experience.jsx";
 import Venture from "./Components/Venture/Venture.jsx";
 import Testimonial from "./Components/Testimonial/Testimonial.jsx";
@@ -29,7 +29,6 @@ function App() {
       <ExperienceSection />
       <Skills />
       <Venture />
-      <EducationSection />
       <Testimonial />
       <Contact />
       <Footer />

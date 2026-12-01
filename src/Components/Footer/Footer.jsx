@@ -6,10 +6,9 @@ import "./Footer.css";
 
 const links = [
   { href: "#projects", label: "Projects" },
-  { href: "#experience", label: "Experience" },
+  { href: "#experience", label: "Experience & Education" },
   { href: "#skills", label: "Skills" },
   { href: "#venture", label: "Venture" },
-  { href: "#education", label: "Education" },
   { href: "#contact", label: "Contact" },
   { href: "/gallery", label: "Design gallery" },
 ];
