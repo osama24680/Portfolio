@@ -1,0 +1,29 @@
+/* shared bits the work and education cards used to get from About.css */
+.about-label {
+    display: inline-block;
+    margin-bottom: 10px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: #4db5ff;
+}
+
+.about_content p {
+    color: var(--colorLight);
+}
+
+#experience .work,
+#education .education {
+    max-width: 960px;
+    margin-top: 0;
+}
+
+.edu_grad_note {
+    margin: 1rem 0 2rem !important;
+    font-size: 0.95rem;
+}
+
+.edu_grad_note a {
+    color: #4db5ff;
+    white-space: nowrap;
+}

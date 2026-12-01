@@ -714,3 +714,15 @@ header.is-pointer .hero_spot {
         right: 0;
     }
 }
+
+/* where I work now — answers the recruiter's first question above the fold */
+.hero_current {
+    margin: 0.9rem 0 1.8rem;
+    font-size: 0.95rem;
+    color: var(--colorLight);
+}
+
+.hero_current strong {
+    color: #fff;
+    font-weight: 600;
+}

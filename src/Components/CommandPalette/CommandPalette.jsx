@@ -15,12 +15,12 @@ const open = (url) => window.open(url, "_blank", "noopener,noreferrer");
 // every command: what it shows, which group it sits in, and what it does
 const buildCommands = (notify) => [
   { group: "Navigate", label: "Home", hint: "Top of the page", Icon: FiHome, run: () => scrollTo("header") },
-  { group: "Navigate", label: "About", hint: "Me · Experience · Education", Icon: FiUser, run: () => scrollTo("about") },
-  { group: "Navigate", label: "The Venture — Vectos (ShoesFit)", hint: "Founder case study", Icon: FiZap, run: () => window.dispatchEvent(new Event("open-venture")) },
-  { group: "Navigate", label: "Skills & Toolkit", hint: "Stack and tools", Icon: FiCode, run: () => scrollTo("experience") },
   { group: "Navigate", label: "Projects", hint: "React & Next.js work", Icon: FiFolder, run: () => scrollTo("projects") },
-  { group: "Navigate", label: "Services", hint: "What I offer", Icon: FiLayers, run: () => scrollTo("services") },
-  { group: "Navigate", label: "Design Gallery", hint: "Photoshop artworks", Icon: FiImage, run: () => scrollTo("gallery") },
+  { group: "Navigate", label: "Experience", hint: "Where I've worked", Icon: FiUser, run: () => scrollTo("experience") },
+  { group: "Navigate", label: "Skills & Toolkit", hint: "Stack and tools", Icon: FiCode, run: () => scrollTo("skills") },
+  { group: "Navigate", label: "The Venture — Vectos (ShoesFit)", hint: "Founder case study", Icon: FiZap, run: () => window.dispatchEvent(new Event("open-venture")) },
+  { group: "Navigate", label: "Education", hint: "Degree & certifications", Icon: FiLayers, run: () => scrollTo("education") },
+  { group: "Navigate", label: "Design Gallery", hint: "Photoshop artworks (separate page)", Icon: FiImage, run: () => { window.location.href = "/gallery"; } },
   { group: "Navigate", label: "Contact", hint: "Send me a message", Icon: FiMessageSquare, run: () => scrollTo("contact") },
   {
     group: "Actions", label: "Copy email address", hint: EMAIL, Icon: FiCopy,

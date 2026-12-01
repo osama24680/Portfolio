@@ -1,12 +1,10 @@
 import React, { useEffect } from "react";
 import Header from "./Components/Header/Header.jsx";
 import Navbar from "./Components/Navbar/Navbar.jsx";
-import About from "./Components/About/About.jsx";
-import Experience from "./Components/Experience/Experience.jsx";
-import Services from "./Components/Services/Services.jsx";
 import Projects from "./Components/Projects/Projects.jsx";
+import { ExperienceSection, EducationSection } from "./Components/About/Sections.tsx";
+import Skills from "./Components/Experience/Experience.jsx";
 import Venture from "./Components/Venture/Venture.jsx";
-import Gallery from "./Components/Gallery/Gallery.jsx";
 import Testimonial from "./Components/Testimonial/Testimonial.jsx";
 import Contact from "./Components/Contact/Contact.jsx";
 import Footer from "./Components/Footer/Footer.jsx";
@@ -27,12 +25,11 @@ function App() {
       <CommandPalette />
       <Header />
       <Navbar />
-      <About />
-      <Venture />
-      <Experience />
       <Projects />
-      <Services />
-      <Gallery />
+      <ExperienceSection />
+      <Skills />
+      <Venture />
+      <EducationSection />
       <Testimonial />
       <Contact />
       <Footer />

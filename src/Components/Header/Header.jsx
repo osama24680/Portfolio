@@ -11,7 +11,7 @@ const roles = ["Front-End Developer", "Startup Founder", "React & Next.js Engine
 
 // each stat carries its own color: aqua for code, gold for money, violet for awards
 const stats = [
-  { value: "10+", label: "Projects shipped", Icon: FiCode, from: "#22d3ee", to: "#4db5ff", rgb: "34, 211, 238" },
+  { value: "9+", label: "Projects shipped", Icon: FiCode, from: "#22d3ee", to: "#4db5ff", rgb: "34, 211, 238" },
   { value: "$1K", label: "Startup funding", Icon: FiTrendingUp, from: "#fde68a", to: "#f59e0b", rgb: "251, 191, 36" },
   { value: "Top 10", label: "Plan International", Icon: FiAward, from: "#c4b5fd", to: "#8b5cf6", rgb: "139, 92, 246" },
 ];
@@ -69,6 +69,10 @@ export default function Header() {
 
           <p className="hero_tagline">
             I turn ideas into working products — from the circuit board to the browser.
+          </p>
+
+          <p className="hero_current">
+            Currently <strong>Front-End Developer @ iFikra</strong> · previously Arabia IT
           </p>
 
           <div className="cta">

@@ -22,7 +22,6 @@ const jobs: IJob[] = [
     location: "Alexandria",
     type: "Internship",
     points: [
-      "Referred by a friend, then successfully passed the interview and technical assessment.",
       "Building a bilingual (English / Arabic, RTL) dental platform — a patient-facing website and a clinic dashboard — with Next.js.",
       "Shipped the Blog, Pricing, Testimonials and Appointment pages, fully localized with next-intl.",
       "Building medical websites in WordPress with Elementor.",
@@ -49,8 +48,7 @@ const jobs: IJob[] = [
     location: "Remotely",
     type: "Full-Time",
     points: [
-      "Recommended for the role by my mentor and team leader.",
-      "Solved real problems and shipped features in a professional team.",
+      "Contributed React features to an existing production project and helped build a second project from scratch alongside a team of engineers.",
     ],
   },
   {
@@ -80,11 +78,6 @@ const jobs: IJob[] = [
 const WorkExperienceComponent = ({}: IProps) => {
   return (
     <div className="work lux_card" onMouseMove={trackSpotlight}>
-      <div className="work_intro">
-        <span className="about-label">EXPERIENCE</span>
-        <h3>Where I've Worked.</h3>
-      </div>
-
       <ol className="work_timeline">
         {jobs.map((job) => (
           <li className="work_item" key={job.company + job.period}>

@@ -7,7 +7,7 @@
 }
 
 /* override the generic `.about_content p` margins */
-.about_content .work p {
+.work p {
     margin: 0;
 }
 
