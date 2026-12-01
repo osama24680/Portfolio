@@ -404,21 +404,6 @@ header.is-pointer .hero_spot {
     white-space: nowrap;
 }
 
-/* live pointer coordinates, like a design tool's status bar */
-.hero_readout {
-    position: absolute;
-    left: 0;
-    bottom: -0.5rem;
-    padding: 4px 10px;
-    font-family: var(--font-mono);
-    font-size: 0.68rem;
-    letter-spacing: 1px;
-    color: rgba(var(--aqua-rgb), 0.7);
-    background: rgba(20, 20, 40, 0.55);
-    border: 1px solid rgba(var(--violet-rgb), 0.25);
-    border-radius: 6px;
-}
-
 /* slowly spinning conic ring behind the arch */
 .hero_ring {
     position: absolute;
@@ -616,8 +601,7 @@ header.is-pointer .hero_spot {
         margin-left: 0;
     }
 
-    .hero_dim,
-    .hero_readout {
+    .hero_dim {
         display: none;
     }
 }

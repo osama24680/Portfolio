@@ -84,27 +84,6 @@ section {
 
 
 /* section titles: big gradient type, like the hero name */
-main,
-body {
-    counter-reset: section;
-}
-
-section {
-    counter-increment: section;
-}
-
-/* engineering-drawing style index above every section title: "// 03" */
-section>h2::before {
-    content: "// " counter(section, decimal-leading-zero);
-    display: block;
-    margin-bottom: 0.6rem;
-    font-family: var(--font-mono);
-    font-size: 0.78rem;
-    font-weight: 500;
-    letter-spacing: 2px;
-    -webkit-text-fill-color: rgba(var(--aqua-rgb), 0.75);
-}
-
 section>h2 {
     margin-bottom: .8rem;
     text-align: center;
@@ -124,30 +103,11 @@ section>h2 {
     margin-bottom: 2rem;
 }
 
-/* section subtitle: small caps framed by fading hairlines */
+/* section tagline: one quiet sentence under the title */
 section>.text_light {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 14px;
     margin-bottom: 3rem;
-    font-size: 0.78rem;
-    font-weight: 500;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-    color: var(--colorPrimary);
-}
-
-section>.text_light::before,
-section>.text_light::after {
-    content: "";
-    width: 48px;
-    height: 1px;
-    background: linear-gradient(90deg, transparent, var(--aqua));
-}
-
-section>.text_light::after {
-    background: linear-gradient(90deg, var(--violet), transparent);
+    font-size: 1rem;
+    color: var(--colorLight);
 }
 
 a {
@@ -311,18 +271,6 @@ img {
 /* =========================================
    SCROLL REVEAL (driven by utils/useScrollReveal)
 ========================================= */
-.reveal {
-    opacity: 0;
-    transform: translateY(36px);
-    transition:
-        opacity 0.8s ease var(--reveal-delay, 0ms),
-        transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) var(--reveal-delay, 0ms);
-}
-
-.reveal.in {
-    opacity: 1;
-    transform: none;
-}
 /* green status pill (hero, contact) */
 .profile_status {
     display: inline-flex;

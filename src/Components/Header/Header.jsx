@@ -160,10 +160,6 @@ export default function Header() {
               </div>
             </div>
           </div>
-
-          <span className="hero_readout" ref={readoutRef} aria-hidden="true">
-            x 0000 · y 0000
-          </span>
         </div>
       </div>
     </header>

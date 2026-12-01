@@ -152,7 +152,7 @@ export default function Projects() {
         </div>
 
         <div className="projects_grid">
-          {visible.map((project, i) => (
+          {visible.map((project) => (
             <article
               key={project.title}
               className="lux_card lux_lift project_card"
@@ -160,9 +160,6 @@ export default function Projects() {
             >
               <div className="project_cover">
                 <img src={project.cover} alt={project.title} loading="lazy" />
-                <span className="project_index">
-                  {String(i + 1).padStart(2, "0")}
-                </span>
               </div>
 
               <div className="project_body">

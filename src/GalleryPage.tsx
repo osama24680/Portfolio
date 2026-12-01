@@ -1,9 +1,7 @@
 import { FiArrowLeft } from "react-icons/fi";
 import Gallery from "./Components/Gallery/Gallery.jsx";
-import { useScrollReveal } from "./utils/useScrollReveal";
 
 export default function GalleryPage() {
-  useScrollReveal();
   document.title = "Design Gallery — Osama Megahed";
 
   return (

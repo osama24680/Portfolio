@@ -10,18 +10,14 @@ import Contact from "./Components/Contact/Contact.jsx";
 import Footer from "./Components/Footer/Footer.jsx";
 import ScrollProgress from "./Components/ScrollProgress/ScrollProgress.jsx";
 import CommandPalette from "./Components/CommandPalette/CommandPalette.jsx";
-import Cursor from "./Components/Cursor/Cursor.jsx";
-import { useScrollReveal } from "./utils/useScrollReveal";
 import { consoleGreeting } from "./utils/consoleGreeting";
 
 function App() {
-  useScrollReveal();
   useEffect(consoleGreeting, []);
 
   return (
     <div>
       <ScrollProgress />
-      <Cursor />
       <CommandPalette />
       <Header />
       <Navbar />

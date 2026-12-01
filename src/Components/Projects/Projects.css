@@ -80,23 +80,6 @@
     background: linear-gradient(180deg, transparent 55%, rgba(20, 20, 40, 0.7));
 }
 
-.project_index {
-    position: absolute;
-    z-index: 1;
-    top: 14px;
-    left: 16px;
-    font-size: 1.6rem;
-    font-weight: 200;
-    line-height: 1;
-    color: #fff;
-    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
-    /* readable on light screenshots too */
-    padding: 6px 10px;
-    background: rgba(10, 12, 28, 0.55);
-    border-radius: 10px;
-    backdrop-filter: blur(4px);
-}
-
 /* ---------- Body ---------- */
 .project_body {
     display: flex;
