@@ -1,5 +1,5 @@
 import { BsLinkedin, BsGithub } from "react-icons/bs";
-import { SiUpwork } from "react-icons/si";
+import { SiUpwork, SiBehance } from "react-icons/si";
 import { FiArrowUp, FiMail } from "react-icons/fi";
 import { trackSpotlight } from "../../utils/spotlight";
 import "./Footer.css";
@@ -17,6 +17,7 @@ const socials = [
   { href: "https://www.linkedin.com/in/osama-megahed-887b76201/", label: "LinkedIn", Icon: BsLinkedin, color: "#0A66C2" },
   { href: "https://github.com/osama24680", label: "GitHub", Icon: BsGithub, color: "#ffffff" },
   { href: "https://www.upwork.com/freelancers/~01cce0d0675a271639", label: "Upwork", Icon: SiUpwork, color: "#14a800" },
+  { href: "https://www.behance.net/osamameaghed", label: "Behance", Icon: SiBehance, color: "#1769ff" },
 ];
 
 export default function Footer() {

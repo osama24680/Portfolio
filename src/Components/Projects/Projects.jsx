@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { FiGithub, FiArrowUpRight, FiImage } from "react-icons/fi";
+import { FiGithub, FiArrowUpRight } from "react-icons/fi";
+import { SiBehance } from "react-icons/si";
 import { trackSpotlight } from "../../utils/spotlight";
 import taskflowCover from "../../assets/projects/taskflow.webp";
 import cinaflixCover from "../../assets/projects/cinaflix.webp";
@@ -199,16 +200,22 @@ export default function Projects() {
           ))}
         </div>
 
-        <a href="/gallery" className="lux_card design_cta" onMouseMove={trackSpotlight}>
+        <a
+          href="https://www.behance.net/osamameaghed"
+          target="_blank"
+          rel="noreferrer"
+          className="lux_card design_cta"
+          onMouseMove={trackSpotlight}
+        >
           <span className="design_cta_icon">
-            <FiImage />
+            <SiBehance />
           </span>
           <span className="design_cta_text">
             <strong>I also design</strong>
             <small>Ads, posters, photo manipulation and low-poly illustration</small>
           </span>
           <span className="design_cta_btn">
-            View the gallery <FiArrowUpRight />
+            View on Behance <FiArrowUpRight />
           </span>
         </a>
       </div>
