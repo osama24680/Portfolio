@@ -85,6 +85,7 @@ const projects = [
       "EmailJS",
     ],
     category: "React",
+    live: "https://vectos-taupe.vercel.app",
     github: "https://github.com/osama24680/Vectos",
   },
   {
