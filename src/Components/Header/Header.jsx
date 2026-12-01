@@ -50,6 +50,7 @@ export default function Header() {
       <div className="container header_container">
         <div className="hero_text">
           <div className="profile_status">
+            <span className="pulse_dot" />
             Based in Alexandria, Egypt
           </div>
 

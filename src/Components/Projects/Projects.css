@@ -238,15 +238,116 @@
     }
 }
 
-.projects_more {
-    margin-top: 2rem;
-    text-align: center;
+/* ---------- EMC: the one WordPress project, shown as a wider featured card ---------- */
+@media (min-width: 1025px) {
+    .project_card.project_featured {
+        grid-column: 2 / 6;
+        flex-direction: row;
+    }
+
+    .project_card.project_featured .project_cover {
+        flex: 0 0 52%;
+        aspect-ratio: auto;
+        min-height: 380px;
+    }
+
+    .project_card.project_featured .project_body {
+        justify-content: center;
+    }
+
+    /* the two cards left before the featured one sit centred in their row */
+    .projects_grid:has(.project_featured:last-child) .project_card:nth-child(3n + 1):nth-last-child(3) {
+        grid-column: 2 / 4;
+    }
+
+    .projects_grid:has(.project_featured:last-child) .project_card:nth-child(3n + 2):nth-last-child(2) {
+        grid-column: 4 / 6;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+    .project_card.project_featured,
+    .projects_grid:has(.project_featured:last-child) .project_card:nth-child(odd):nth-last-child(2) {
+        grid-column: 1 / -1;
+        flex-direction: row;
+    }
+
+    .project_card.project_featured .project_cover,
+    .projects_grid:has(.project_featured:last-child) .project_card:nth-child(odd):nth-last-child(2) .project_cover {
+        flex: 0 0 50%;
+        aspect-ratio: auto;
+        min-height: 320px;
+    }
+}
+
+/* ---------- "I also design" call to action ---------- */
+.design_cta {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    max-width: 860px;
+    margin: 2.5rem auto 0;
+    padding: 1.25rem 1.5rem;
+    border-radius: 20px;
+    text-decoration: none;
+    color: inherit;
+}
+
+.design_cta_icon {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    font-size: 1.5rem;
+    color: #fbbf24;
+    background: rgba(251, 191, 36, 0.12);
+    border: 1px solid rgba(251, 191, 36, 0.35);
+}
+
+.design_cta_text {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    flex: 1;
+    text-align: left;
+}
+
+.design_cta_text strong {
+    font-size: 1.15rem;
+    color: #fff;
+}
+
+.design_cta_text small {
+    font-size: 0.9rem;
     color: var(--colorLight);
 }
 
-.projects_more a {
+.design_cta_btn {
     display: inline-flex;
     align-items: center;
-    gap: 0.3rem;
-    color: #4db5ff;
+    gap: 0.4rem;
+    flex: none;
+    padding: 0.7rem 1.2rem;
+    border-radius: 999px;
+    font-weight: 600;
+    color: #0b1020;
+    background: linear-gradient(135deg, #fde68a, #f59e0b);
+    transition: transform 0.2s ease;
+}
+
+.design_cta:hover .design_cta_btn {
+    transform: translateX(3px);
+}
+
+@media (max-width: 600px) {
+    .design_cta {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .design_cta_text {
+        text-align: center;
+    }
 }

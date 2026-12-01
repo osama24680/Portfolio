@@ -39,8 +39,9 @@ export default function Venture() {
       // wait for the content to mount, then bring it into view
       requestAnimationFrame(() => sectionRef.current?.scrollIntoView({ behavior: "smooth" }));
     };
+    // opens only on a click (navbar link, command palette, "Read the case study"),
+    // never by itself on page load
     const onHash = () => window.location.hash === "#venture" && show();
-    onHash();
     window.addEventListener(OPEN_VENTURE, show);
     window.addEventListener("hashchange", onHash);
     return () => {

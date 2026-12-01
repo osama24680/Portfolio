@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { FiGithub, FiArrowUpRight } from "react-icons/fi";
+import { FiGithub, FiArrowUpRight, FiImage } from "react-icons/fi";
 import { trackSpotlight } from "../../utils/spotlight";
 import taskflowCover from "../../assets/projects/taskflow.jpg";
 import cinaflixCover from "../../assets/projects/cinaflix.jpg";
@@ -111,6 +111,7 @@ const projects = [
     cover: emcCover,
     tags: ["WordPress", "Elementor", "Figma", "Responsive Design", "Custom CSS"],
     category: "WordPress",
+    featured: true,
     live: "https://royalblue-lark-781718.hostingersite.com",
   },
 ];
@@ -154,7 +155,7 @@ export default function Projects() {
           {visible.map((project, i) => (
             <article
               key={project.title}
-              className="lux_card lux_lift project_card"
+              className={`lux_card lux_lift project_card ${project.featured ? "project_featured" : ""}`}
               onMouseMove={trackSpotlight}
             >
               <div className="project_cover">
@@ -201,10 +202,18 @@ export default function Projects() {
           ))}
         </div>
 
-        <p className="projects_more">
-          I also design — ads, posters and photo manipulation.{" "}
-          <a href="/gallery">See the design gallery <FiArrowUpRight /></a>
-        </p>
+        <a href="/gallery" className="lux_card design_cta" onMouseMove={trackSpotlight}>
+          <span className="design_cta_icon">
+            <FiImage />
+          </span>
+          <span className="design_cta_text">
+            <strong>I also design</strong>
+            <small>31 ads, posters and photo manipulations made in Photoshop</small>
+          </span>
+          <span className="design_cta_btn">
+            View the gallery <FiArrowUpRight />
+          </span>
+        </a>
       </div>
     </section>
   );
