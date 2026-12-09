@@ -4,7 +4,7 @@ import { SiBehance } from "react-icons/si";
 import { trackSpotlight } from "../../utils/spotlight";
 import taskflowCover from "../../assets/projects/taskflow.webp";
 import cinaflixCover from "../../assets/projects/cinaflix.webp";
-import freshcartCover from "../../assets/projects/freshcart.webp";
+import vendoraCover from "../../assets/projects/vendora.webp";
 import vectosCover from "../../assets/projects/vectos.webp";
 import emcCover from "../../assets/projects/emc.webp";
 import "./Projects.css";
@@ -54,22 +54,24 @@ const projects = [
   },
 
   {
-    title: "FreshCart — Grocery E-commerce",
+    title: "Vendora — Multi-Category E-commerce",
     description:
-      "A grocery storefront on Next.js 16 and React 19 — server-side cached product and category data with \"use cache\", Suspense streaming, a hero carousel, deal banners and category browsing. Shop and auth pages are in progress.",
-    cover: freshcartCover,
+      "A full storefront on Next.js 16 and React 19 — NextAuth sign-in, cart, wishlist, saved addresses, cash or Stripe checkout and order history, with product filters, sorting, compare, \"use cache\" data and Suspense streaming. Accessible (0 axe violations) and responsive.",
+    cover: vendoraCover,
     tags: [
       "Next.js 16",
       "React 19",
       "TypeScript",
       "Tailwind CSS 4",
+      "NextAuth",
+      "React Hook Form",
+      "Zod",
       "shadcn/ui",
-      "Embla Carousel",
-      "Route API",
+      "Stripe",
     ],
     category: "Next",
     live: "https://fresh-cart-tau-liard.vercel.app",
-    github: "https://github.com/osama24680/FreshCart",
+    github: "https://github.com/osama24680/Vendora",
   },
   {
     title: "Vectos — Smart-Shoe Health Platform",
