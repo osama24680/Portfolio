@@ -56,7 +56,7 @@ const projects = [
   {
     title: "Vendora — Multi-Category E-commerce",
     description:
-      "A full storefront on Next.js 16 and React 19 — NextAuth sign-in, cart, wishlist, saved addresses, cash or Stripe checkout and order history, with product filters, sorting, compare, \"use cache\" data and Suspense streaming. Accessible (0 axe violations) and responsive.",
+      "A full storefront on Next.js 16 and React 19 — a full-screen collection hero with WebGL hover particles, editorial categories, campaign banners and Trending / New / Handpicked product rows, plus Quick View and a \"Complete the look\" bundle. Underneath: NextAuth, cart, wishlist, cash or Stripe checkout, URL-driven filters, \"use cache\" data and Suspense streaming with skeletons.",
     cover: vendoraCover,
     tags: [
       "Next.js 16",
@@ -68,6 +68,7 @@ const projects = [
       "Zod",
       "shadcn/ui",
       "Stripe",
+      "WebGL",
     ],
     category: "Next",
     live: "https://fresh-cart-tau-liard.vercel.app",
