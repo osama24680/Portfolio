@@ -71,7 +71,7 @@ const projects = [
       "WebGL",
     ],
     category: "Next",
-    live: "https://fresh-cart-tau-liard.vercel.app",
+    live: "https://vendora-eg.vercel.app",
     github: "https://github.com/osama24680/Vendora",
   },
   {
